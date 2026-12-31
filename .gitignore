@@ -1,0 +1,14 @@
+# MNIST dataset at project root (downloaded automatically by train.py and evaluate.py)
+/data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and OS files
+.env
+.DS_Store
