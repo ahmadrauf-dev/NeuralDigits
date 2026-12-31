@@ -1,8 +1,4 @@
-# Handwritten Digit Recognition Using PyTorch and MLflow
 
-A beginner-friendly machine learning project that recognizes handwritten digits (0–9) from the MNIST dataset using a simple Artificial Neural Network (ANN) built with **PyTorch**, tracked with **MLflow**, evaluated with **Scikit-learn** and **Matplotlib**, and served through a simple **Streamlit** web application.
-
-This project is written for clarity and readability so every line of code can be easily understood and explained during a university viva.
 
 ---
 
@@ -139,12 +135,6 @@ Six manual experiments are executed in `train.py` with different combinations of
 - Increasing the hidden layers to `256, 128` (Experiment 5) raises accuracy to `98.02%`.
 - Adding mild data augmentation (`RandomAffine(degrees=12, translate=(0.08, 0.08), scale=(0.88, 1.12))`) in Experiment 6 lowers test loss dramatically (`0.0818` → **`0.0507`**), achieves the best clean test accuracy (**`98.31%`**), and strongly improves accuracy on tilted and shifted real-world images (e.g., `±15°` rotated digits improved from `93%` to `99%`).
 
-### Key Viva Terms
-
-- **Epoch:** One complete pass over all 60,000 training images.
-- **Batch:** A small subset of images (64 here) processed together before updating weights.
-- **Learning rate:** Controls how big each weight update step is (too large can overshoot; too small trains slowly).
-- **Hyperparameter tuning:** Testing different training configurations systematically to find the model that generalizes best to unseen test data.
 
 ---
 
